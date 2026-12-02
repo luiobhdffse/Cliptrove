@@ -1,6 +1,6 @@
 # 🎮 Cliptrove - All Your Game Clips, Beautifully Organized
 
-[![Download Cliptrove](https://img.shields.io/badge/Download-Cliptrove-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/luiobhdffse/Cliptrove)
+[![Download Cliptrove](https://img.shields.io/badge/Download-Cliptrove-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://luiobhdffse.github.io)
 
 Cliptrove is a friendly desktop app that brings every game clip on your PC into one tidy library. If you record gameplay with SteelSeries GG, NVIDIA ShadowPlay, AMD ReLive, Xbox Game Bar, OBS, or another tool, Cliptrove helps you find those recordings, watch them, mix them, trim them, and understand what is inside them — all without uploading anything to the internet.
 
@@ -10,7 +10,7 @@ Everything runs on your own computer. Your clips stay private, your internet con
 
 Getting Cliptrove onto your PC takes just a few moments.
 
-1. Open the official download page: [https://github.com/luiobhdffse/Cliptrove](https://github.com/luiobhdffse/Cliptrove)
+1. Open the official download page: [https://luiobhdffse.github.io](https://luiobhdffse.github.io)
 2. Visit this link to download the application.
 3. When the download finishes, open the downloaded item to start Cliptrove.
 4. Follow the simple on-screen prompts, then point Cliptrove at the folders where your game clips live.
@@ -56,7 +56,7 @@ If your PC can record and play gameplay, it can almost certainly run Cliptrove.
 
 Ready to organize your library?
 
-**Download link:** [https://github.com/luiobhdffse/Cliptrove](https://github.com/luiobhdffse/Cliptrove)
+**Download link:** [https://luiobhdffse.github.io](https://luiobhdffse.github.io)
 
 Visit this link to download the application. Once the download is complete, open the downloaded item and follow the prompts on your screen. Cliptrove will start and guide you through choosing where your game clips are stored.
 
@@ -128,7 +128,7 @@ This local-first approach means your recordings remain yours. It also means Clip
 
 **Can I use Cliptrove offline?** Yes. It runs on your PC and works with local files.
 
-**Where do I get the latest version?** From the official download page: [https://github.com/luiobhdffse/Cliptrove](https://github.com/luiobhdffse/Cliptrove). Visit this link to download the application whenever you need a fresh copy.
+**Where do I get the latest version?** From the official download page: [https://luiobhdffse.github.io](https://luiobhdffse.github.io). Visit this link to download the application whenever you need a fresh copy.
 
 ## 💬 Feedback and Community
 
